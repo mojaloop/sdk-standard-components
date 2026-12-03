@@ -14,7 +14,6 @@
     // ts-auto-mock and micromatch are already at their latest versions (ts-auto-mock pins
     // micromatch exactly), so no parent bump removes it. Remove once braces 3.0.4 ships.
     "GHSA-g3hv-75wg-m249",
-    "GHSA-c859-jr93-m5j4",
-    "GHSA-c9rx-x947-fp3h"
+    "GHSA-c859-jr93-m5j4"
   ]
 }
