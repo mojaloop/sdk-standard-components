@@ -13,6 +13,7 @@
     // @mojaloop/api-snippets -> ts-auto-mock@3.7.4 -> micromatch@4.0.8 -> braces, and both
     // ts-auto-mock and micromatch are already at their latest versions (ts-auto-mock pins
     // micromatch exactly), so no parent bump removes it. Remove once braces 3.0.4 ships.
-    "GHSA-vfj7-8cjw-p6xm"
+    "GHSA-g3hv-75wg-m249",
+    "GHSA-c859-jr93-m5j4"
   ]
 }
