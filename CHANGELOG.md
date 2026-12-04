@@ -1,4 +1,11 @@
 # Changelog: [mojaloop/sdk-standard-components](https://github.com/mojaloop/sdk-standard-components)
+### [19.19.4](https://github.com/mojaloop/sdk-standard-components/compare/v19.19.3...v19.19.4) (2026-12-04)
+
+
+### Chore
+
+* **deps:** update dependencies, apply security patches and move to Node 26 ([#330](https://github.com/mojaloop/sdk-standard-components/issues/330)) ([183b132](https://github.com/mojaloop/sdk-standard-components/commit/183b132d32033db6a5ec6be653a6c93805e69762))
+
 ### [19.19.3](https://github.com/mojaloop/sdk-standard-components/compare/v19.19.2...v19.19.3) (2026-10-10)
 
 
