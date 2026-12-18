@@ -109,7 +109,7 @@
     "@eslint/js": "^10.0.1",
     "@mojaloop/api-snippets": "^18.4.5",
     "@types/jest": "30.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "audit-ci": "8.0.1",
     "axios-mock-adapter": "2.1.0",
     "eslint": "10.17.0",
