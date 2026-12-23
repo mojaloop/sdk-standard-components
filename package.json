@@ -45,7 +45,7 @@
   "dependencies": {
     "@mojaloop/central-services-logger": "12.0.1",
     "@mojaloop/ml-number": "^11.4.7",
-    "@mojaloop/ml-schema-transformer-lib": "2.10.1",
+    "@mojaloop/ml-schema-transformer-lib": "2.10.4",
     "axios": "1.22.0",
     "axios-retry": "4.5.0",
     "base64url": "3.0.1",
