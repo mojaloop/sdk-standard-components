@@ -1,23 +1,34 @@
 disabled: false
 scan-type: source
 ignore:
-  - vulnerability: GHSA-vfj7-8cjw-p6xm
-    include-aliases: true
-    reason: >-
-      braces: no patched release exists (<= 3.0.3 affected, 3.0.3 is latest); ts-auto-mock -> micromatch path already at
-      latest
+  # Dev/test-time only: these copies come from jest 30 (test runner) and are not shipped with
+  # the published package. No patched release exists in the majors their consumers ask for.
   - vulnerability: GHSA-g3hv-75wg-m249
     include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: minimatch (moderate severity) as of 2026-12-01'
+    reason: >-
+      minimatch 9.0.9 and 10.2.6 (dev only): jest -> @jest/transform -> babel-plugin-istanbul -> test-exclude ->
+      glob 10 -> minimatch ^9, and jest -> @jest/reporters / test-exclude -> glob 13 / minimatch ^10; fixed only in
+      minimatch 11.0.1, no patched 9.x or 10.x release (2026-12-18)
   - vulnerability: GHSA-c859-jr93-m5j4
     include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: minimatch (moderate severity) as of 2026-12-01'
+    reason: >-
+      minimatch 9.0.9 and 10.2.6 (dev only), same jest paths as GHSA-g3hv-75wg-m249; fixed only in minimatch 11.0.8,
+      no patched 9.x or 10.x release (2026-12-18)
   - vulnerability: GHSA-3g3m-2fjr-6pw4
     include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: glob (moderate severity) as of 2026-12-01'
+    reason: >-
+      glob 10.5.0 (dev only): jest -> @jest/transform -> babel-plugin-istanbul -> test-exclude (^10.4.1); fixed in
+      glob 13.0.7 (applied by override to jest's glob 13 copy) and 14.0.2, no patched 10.x release (2026-12-18)
   - vulnerability: GHSA-qxr8-q827-836c
     include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: glob (moderate severity) as of 2026-12-01'
+    reason: >-
+      glob 13.0.7 (dev only): jest -> @jest/reporters, jest-config, jest-runtime (^13.0.6); fixed only in glob
+      14.0.6, no patched 13.x release (2026-12-18)
+  - vulnerability: GHSA-c6wh-w8c3-cv3g
+    include-aliases: true
+    reason: >-
+      glob 10.5.0 and 13.0.7 (dev only), same jest paths as GHSA-3g3m-2fjr-6pw4 and GHSA-qxr8-q827-836c; fixed only
+      in glob 14.0.6, no patched 10.x or 13.x release (2026-12-18)
 output:
   - table
   - json

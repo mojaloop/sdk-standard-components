@@ -5,15 +5,9 @@
   "allowlist": [
     // NOTE: Please add as much information as possible to any items added to the allowList
     //
-    // Only one advisory in this tree has no fix in any version. Everything else is patched
-    // with a real npm override in package.json rather than suppressed here.
-    //
-    // GHSA-vfj7-8cjw-p6xm - braces: no patched release exists in any major - the advisory
-    // covers "<= 3.0.3" and 3.0.3 is the newest version published. One of its two paths is
-    // @mojaloop/api-snippets -> ts-auto-mock@3.7.4 -> micromatch@4.0.8 -> braces, and both
-    // ts-auto-mock and micromatch are already at their latest versions (ts-auto-mock pins
-    // micromatch exactly), so no parent bump removes it. Remove once braces 3.0.4 ships.
-    "GHSA-g3hv-75wg-m249",
-    "GHSA-c859-jr93-m5j4"
+    // Empty: the production tree has no open advisories (2026-12-18). Advisories in the
+    // production tree are patched with npm overrides in package.json rather than suppressed
+    // here. The remaining minimatch/glob advisories are in jest's dev-only tree, which
+    // "skip-dev" excludes; see .grype.yaml for those.
   ]
 }
