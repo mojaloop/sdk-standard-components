@@ -46,7 +46,7 @@
     "@mojaloop/central-services-logger": "^12.0.1",
     "@mojaloop/ml-number": "^11.4.7",
     "@mojaloop/ml-schema-transformer-lib": "^2.10.4",
-    "axios": "1.22.0",
+    "axios": "1.23.0",
     "axios-retry": "4.5.0",
     "base64url": "3.0.1",
     "safe-stable-stringify": "3.0.1",
@@ -60,7 +60,7 @@
       "minimatch": "5.1.9"
     },
     "ajv": "8.20.0",
-    "axios": "1.22.0",
+    "axios": "1.23.0",
     "eslint": {
       "ajv": "6.15.0"
     },
@@ -110,10 +110,10 @@
     "@mojaloop/api-snippets": "^18.4.5",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.12",
-    "audit-ci": "8.0.1",
+    "audit-ci": "8.1.1",
     "axios-mock-adapter": "2.1.0",
     "eslint": "10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jest": "30.5.2",
     "jest-junit": "17.0.0",
     "nock": "15.0.7",
